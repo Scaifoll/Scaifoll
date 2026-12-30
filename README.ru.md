@@ -19,5 +19,6 @@
 
 - **Боты** · [Панель стрима в Discord](https://github.com/Scaifoll/actorstep-discord-bot) · [Модерация Telegram](https://github.com/Scaifoll/jail-moderator) · [Фильтр имён](https://github.com/Scaifoll/tg_bot)
 - **Браузер и CLI** · [Steam → CYBERSHOKE](https://github.com/Scaifoll/Shoke-x-Steam) · [Расчёт стоимости стройматериалов](https://github.com/Scaifoll/testovoe-monolit)
+- **Локальные утилиты** · [MyCinema Probe · Python](https://github.com/Scaifoll/mycinema-probe) · [CfgDeck Core · C#](https://github.com/Scaifoll/cfgdeck-core)
 
 **Код**　[Тесты турнирной сетки](https://github.com/Scaifoll/bracket-studio/blob/main/test/bracket.test.js)　·　[Подбор игроков](https://github.com/Scaifoll/duo-rooms/blob/main/server/room_manager.py)　·　[База розыгрышей](https://github.com/Scaifoll/step-giveaway/blob/main/db.py)

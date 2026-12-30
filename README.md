@@ -19,5 +19,6 @@ I'm **Kirill**. I build web apps and bots for gaming communities. My projects gr
 
 - **Community bots** · [Discord stream panel](https://github.com/Scaifoll/actorstep-discord-bot) · [Telegram moderation](https://github.com/Scaifoll/jail-moderator) · [Name filter](https://github.com/Scaifoll/tg_bot)
 - **Browser & CLI** · [Steam → CYBERSHOKE](https://github.com/Scaifoll/Shoke-x-Steam) · [Regional pricing CLI](https://github.com/Scaifoll/testovoe-monolit)
+- **Local tools** · [MyCinema Probe · Python](https://github.com/Scaifoll/mycinema-probe) · [CfgDeck Core · C#](https://github.com/Scaifoll/cfgdeck-core)
 
 **Inside the code**　[Bracket tests](https://github.com/Scaifoll/bracket-studio/blob/main/test/bracket.test.js)　·　[Room matching](https://github.com/Scaifoll/duo-rooms/blob/main/server/room_manager.py)　·　[Giveaway storage](https://github.com/Scaifoll/step-giveaway/blob/main/db.py)
