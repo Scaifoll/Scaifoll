@@ -1,52 +1,23 @@
+![Kirill · Scaifoll — Web apps, bots and automation](assets/horizon.svg)
 
-![image](https://user-images.githubusercontent.com/107795491/200791528-7e476c92-b028-43fd-9535-69ea4edfa899.png)
+**[Try the tournament demo ↗](https://scaifoll.github.io/bracket-studio/)**　·　[По-русски](README.ru.md)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Computer+science+student)](https://git.io/typing-svg)
+I'm **Kirill**. I build web apps and bots for gaming communities. My projects grew out of organizing matches, keeping track of sign-ups and helping moderators run group chats.
 
+## Selected projects
 
+| Project | What to look for | Stack |
+| --- | --- | --- |
+| **[Bracket Studio](https://github.com/Scaifoll/bracket-studio)** | Change a quarterfinal winner in the [live bracket](https://scaifoll.github.io/bracket-studio/). Only the affected path resets. | TypeScript |
+| **[Step Giveaway](https://github.com/Scaifoll/step-giveaway)** | A bot and a Telegram Mini App share a draw. A database constraint blocks repeat entries. | aiogram · FastAPI · SQLite |
+| **[Duo Rooms](https://github.com/Scaifoll/duo-rooms)** | Two clients join the same game. The server validates turns and broadcasts the board. | Python · WebSocket · JS |
+| **[CodeLens](https://github.com/Scaifoll/codelens-review)** | A passing code check and a teacher’s final grade are separate decisions. | PHP · Yii2 extract |
+| **[Game Night Polls](https://github.com/Scaifoll/game-night-polls)** | A vote changes the start time. The bot recalculates who still needs a reminder. | Python · pytest |
+| **[Daily Planner](https://github.com/Scaifoll/daily-planner)** | The same task goes through create, update and delete in an isolated API test. | FastAPI · SQLAlchemy |
 
+### More tools
 
+- **Community bots** · [Discord stream panel](https://github.com/Scaifoll/actorstep-discord-bot) · [Telegram moderation](https://github.com/Scaifoll/jail-moderator) · [Name filter](https://github.com/Scaifoll/tg_bot)
+- **Browser & CLI** · [Steam → CYBERSHOKE](https://github.com/Scaifoll/Shoke-x-Steam) · [Regional pricing CLI](https://github.com/Scaifoll/testovoe-monolit)
 
-<div align="center">
-  <img src="https://media.giphy.com/media/gU25raLP4pUu4/giphy.gif" width="600" height="300"/>
-</div>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Computer+science+student)](https://git.io/typing-svg)
----
-
-![Snake animation](https://github.com/Scaifoll/Scaifoll/blob/output/github-contribution-grid-snake.svg)
-
-
-### :man_technologist: About Me :
-  product owner / manager <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">.
-- :telescope: interested in frontend developing
-
-- :seedling: exploring js & react.js
-
-- :zap: free time is for learning something new
-
-- 👑 [Hyego Team](https://scaifoll) CEO
-
----
-
-### :hammer_and_wrench: Languages and Tools :
-
-
-<img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg" title="vuejs" alt="vuejs" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="nodejs" alt="nodejs" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="git" alt="git" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" title="github" alt="github" width="40" height="40"/>&nbsp;
-<img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="vscode" alt="vscode" width="40" height="40"/>&nbsp;
-
----
-
-### :fire: My Stats :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=skreepx&theme=dark&background=000000)](https://git.io/streak-stats)
-### 🧊 Most used :
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=skreepx&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
----
+**Inside the code**　[Bracket tests](https://github.com/Scaifoll/bracket-studio/blob/main/test/bracket.test.js)　·　[Room matching](https://github.com/Scaifoll/duo-rooms/blob/main/server/room_manager.py)　·　[Giveaway storage](https://github.com/Scaifoll/step-giveaway/blob/main/db.py)
